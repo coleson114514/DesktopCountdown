@@ -6,6 +6,16 @@
 
 ![版本](https://img.shields.io/badge/version-1.0.1-4f8cff) ![平台](https://img.shields.io/badge/Windows-10%20%2F%2011-0078d4) ![运行时](https://img.shields.io/badge/.NET-9.0-512bd4) ![协议](https://img.shields.io/badge/license-MIT-green)
 
+## 直接下载（推荐）
+
+**[⬇ 下载绿色版 DesktopCountdown.exe](https://github.com/coleson114514/DesktopCountdown/releases/latest/download/DesktopCountdown.exe)** · 约 53 MB
+
+单个 exe，已内置 .NET 9 运行时，**不需要安装任何东西**，双击即用，可放 U 盘随身带。
+
+下载后可直接双击运行；如果 Windows 提示"未知发布者"，点 **更多信息 → 仍要运行**（程序没有代码签名证书）。
+
+其他版本与更新记录见 [Releases](https://github.com/coleson114514/DesktopCountdown/releases)。
+
 ---
 
 ## 功能

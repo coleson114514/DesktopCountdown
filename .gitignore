@@ -24,3 +24,6 @@ sandbox-test.txt
 *.7z
 Thumbs.db
 desktop.ini
+release-green/
+_greentest/
+

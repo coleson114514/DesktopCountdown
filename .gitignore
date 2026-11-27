@@ -1,0 +1,26 @@
+# ── 构建产物 ──────────────────────────────────────────────
+bin/
+obj/
+dist/
+publish/
+*.user
+*.suo
+.vs/
+
+# ── 运行/调试产物（截图、日志、自测输出）──────────────────
+tmp/
+*.log
+widget-*.png
+widget-*.txt
+shot-*.png
+preview-*.png
+screen-region.png
+selftest-result.txt
+
+# ── 工具与本地杂项 ────────────────────────────────────────
+dsh-usage/
+tools/
+sandbox-test.txt
+*.7z
+Thumbs.db
+desktop.ini

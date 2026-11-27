@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>DesktopCountdown</AssemblyName>
+    <RootNamespace>DesktopCountdown</RootNamespace>
+    <ApplicationTitle>桌面倒计时</ApplicationTitle>
+    <Version>1.0.1</Version>
+  </PropertyGroup>
+</Project>
